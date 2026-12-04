@@ -1,25 +1,15 @@
 ---
 name: indice
-description: "Índice de los 84 formularios de Medidas cautelares y diligencias preliminares. Úsala cuando el usuario pida un documento de esta materia y no esté claro qué formulario usar: propone el adecuado y lo abre. Requiere Jurisprudenciator."
+description: "Índice de los 52 formularios de Medidas cautelares y diligencias preliminares — Demandas y solicitudes, Contestaciones y oposiciones y Escritos de trámite. Úsala cuando el usuario pida un documento de esta materia y no esté claro qué formulario usar: propone el adecuado y lo abre. Requiere Jurisprudenciator."
 ---
 
-# Medidas cautelares y diligencias preliminares: índice de formularios
+# Medidas cautelares y diligencias preliminares — Demandas y solicitudes, Contestaciones y oposiciones y Escritos de trámite: índice de formularios
 
-> Plugin `formularios-medidas-cautelares-civiles` · 84 formularios · normativa revisada el 25-11-2026.
+> Plugin `formularios-medidas-cautelares-civiles` · 52 formularios · normativa revisada el 25-11-2026.
 
 ## Qué es
 
 Para asegurar el pleito antes o durante el proceso: embargo preventivo, anotación preventiva de demanda, prohibiciones de disponer, administración judicial, diligencias preliminares, aseguramiento y anticipación de prueba, y oposición a las medidas.
-
-## Cómo se usa
-
-Cuéntale a Claude qué documento necesitas y para qué caso. Esta skill busca en la lista de abajo el formulario que mejor encaja (por tipo de documento y por su nombre) y lo abre. Si hay dos o tres que encajan, te los propone para que elijas.
-
-Ejemplos de petición:
-
-- «Solicitud de embargo preventivo antes de la demanda»
-- «Diligencias preliminares de exhibición de documentos»
-- «Oposición a una medida cautelar acordada sin audiencia»
 
 ## Instrucciones para Claude
 
@@ -46,11 +36,17 @@ Cita solo lo que devuelva Jurisprudenciator (artículo vigente, ECLI o ROJ, dato
 
 ### Cómo elegir
 
-Busca por tipo de documento y por nombre. Cada formulario es una skill de este plugin (`/formularios-medidas-cautelares-civiles:<skill>`). Si dudas entre dos, elige el que mejor encaje con los hechos y dilo; si la petición es ambigua, propón al usuario los dos o tres formularios que mejor encajan y pregúntale cuál quiere. Las reglas del tema están en `marco.md`.
+Busca por tipo de documento y por nombre. Cada formulario es una skill de este plugin (`/formularios-medidas-cautelares-civiles:<skill>`). Si dudas entre dos, elige el que mejor encaje con los hechos y dilo; si la petición es ambigua, propón al usuario los dos o tres formularios que mejor encajan y pregúntale cuál quiere. Las reglas del tema están en `marco.md` y el procedimiento obligatorio de todos los formularios, en `procedimiento.md` (ambos en esta carpeta).
 
 ### Cómo usar el formulario elegido
 
-Invoca su skill. Si esa skill no aparece en tu lista de skills disponibles (puede pasar cuando hay muchas skills instaladas), lee directamente su fichero `SKILL.md`: está en la carpeta hermana de esta (`../<skill>/SKILL.md`). Síguelo igual que si la hubieras invocado: el formulario que se rellena está en `../<skill>/assets/formulario.md` y la guía del tema es el `marco.md` de esta carpeta.
+Invoca su skill. Si no aparece en tu lista de skills disponibles, lee directamente `../<skill>/SKILL.md` y síguelo igual: el formulario está en `../<skill>/assets/formulario.md`.
+
+### Otras partes de esta colección
+
+Si el formulario que se pide no está en esta lista, puede estar en otra parte (plugin aparte, también con Jurisprudenciator):
+
+- `formularios-medidas-cautelares-civiles-comunicaciones-y-actas`: Comunicaciones y cartas y Actas, estatutos y escrituras
 
 ### Demandas, peticiones y solicitudes iniciales (3)
 
@@ -59,7 +55,6 @@ Invoca su skill. Si esa skill no aparece en tu lista de skills disponibles (pued
 | CIV-1214 | Solicitud de medidas cautelares previas para prohibir una actividad | `solicitud-medidas-cautelares-previas-prohibir-actividad-civ-1214` |
 | CIV-1222 | Solicitud de medidas cautelares previas a la demanda en parejas de hecho | `solicitud-medidas-cautelares-previas-demanda-parejas-civ-1222` |
 | CIV-2792 | Demanda de reclamación por contrato de agencia con petición de embargo preventivo sin audiencia | `demanda-reclamacion-contrato-agencia-peticion-embargo-civ-2792` |
-
 ### Contestaciones, oposiciones y alegaciones (7)
 
 | Código | Formulario | Skill |
@@ -71,49 +66,6 @@ Invoca su skill. Si esa skill no aparece en tu lista de skills disponibles (pued
 | CIV-1223 | Escrito de oposición a la modificación de una medida cautelar | `escrito-oposicion-modificacion-medida-cautelar-civ-1223` |
 | CIV-1242 | Oposición del demandado a la medida cautelar de embargo preventivo | `oposicion-demandado-medida-cautelar-embargo-preventivo-civ-1242` |
 | CIV-1252 | Oposición de la persona requerida a las diligencias preliminares | `oposicion-persona-requerida-diligencias-preliminares-civ-1252` |
-
-### Estatutos, actas, certificaciones y escrituras (1)
-
-| Código | Formulario | Skill |
-|---|---|---|
-| CIV-1205 | Acta de la vista de medidas cautelares con audiencia previa de la parte contraria | `acta-vista-medidas-cautelares-audiencia-previa-parte-civ-1205` |
-
-### Comunicaciones, requerimientos y cartas (31)
-
-| Código | Formulario | Skill |
-|---|---|---|
-| CIV-1200 | Solicitud de diligencia preliminar de exhibición de cosa mueble | `solicitud-diligencia-preliminar-exhibicion-cosa-mueble-civ-1200` |
-| CIV-1203 | Solicitud de embargo preventivo de bienes presentada tras la demanda principal | `solicitud-embargo-preventivo-bienes-presentada-tras-civ-1203` |
-| CIV-1207 | Solicitud de asociación de consumidores de medida cautelar de cese de conducta previa a la demanda | `solicitud-asociacion-consumidores-medida-cautelar-cese-civ-1207` |
-| CIV-1208 | Solicitud de medida cautelar junto con la demanda principal, modelo general | `solicitud-medida-cautelar-junto-demanda-principal-civ-1208` |
-| CIV-1209 | Solicitud de anticipación de prueba en juicio verbal | `solicitud-anticipacion-prueba-juicio-verbal-civ-1209` |
-| CIV-1210 | Solicitud oficial de orden de protección de víctimas de violencia doméstica o de género | `solicitud-oficial-orden-proteccion-victimas-violencia-civ-1210` |
-| CIV-1211 | Solicitud de embargo preventivo a instancia de parte en un procedimiento arbitral | `solicitud-embargo-preventivo-instancia-parte-civ-1211` |
-| CIV-1217 | Solicitud de alzar medidas cautelares tras sentencia absolutoria firme y de indemnización de daños | `solicitud-alzar-medidas-cautelares-tras-sentencia-civ-1217` |
-| CIV-1221 | Solicitud de embargo preventivo posterior a la demanda y sin audiencia del demandado | `solicitud-embargo-preventivo-posterior-demanda-sin-civ-1221` |
-| CIV-1229 | Solicitud del demandante de mantener los embargos preventivos tras sentencia estimatoria | `solicitud-demandante-mantener-embargos-preventivos-civ-1229` |
-| CIV-1230 | Solicitud de diligencias preliminares conforme al artículo 256.1.6 LEC | `solicitud-diligencias-preliminares-conforme-articulo-civ-1230` |
-| CIV-1231 | Solicitud del demandado de continuar la obra o asegurarla, ofreciendo caución | `solicitud-demandado-continuar-obra-asegurarla-civ-1231` |
-| CIV-1234 | Solicitud de embargo preventivo junto a la demanda, sin audiencia del demandado y con caución | `solicitud-embargo-preventivo-junto-demanda-sin-civ-1234` |
-| CIV-1236 | Solicitud de diligencia preliminar de exhibición de cosa en poder del demandado | `solicitud-diligencia-preliminar-exhibicion-cosa-poder-civ-1236` |
-| CIV-1237 | Solicitud de prueba pericial anticipada sobre defectos constructivos antes del proceso | `solicitud-prueba-pericial-anticipada-sobre-defectos-civ-1237` |
-| CIV-1238 | Solicitud de aseguramiento de prueba para conservar el estado de una cosa mueble | `solicitud-aseguramiento-prueba-conservar-estado-cosa-civ-1238` |
-| CIV-1239 | Solicitud de prueba anticipada de testigos antes del inicio del proceso | `solicitud-prueba-anticipada-testigos-antes-inicio-civ-1239` |
-| CIV-1240 | Solicitud del demandado de alzar la medida cautelar por cambio de las circunstancias | `solicitud-demandado-alzar-medida-cautelar-cambio-civ-1240` |
-| CIV-1243 | Solicitud del demandante de mantener la cautelar tras sentencia absolutoria en primera instancia | `solicitud-demandante-mantener-cautelar-tras-sentencia-civ-1243` |
-| CIV-1244 | Solicitud de medida cautelar de prohibición de hacer al demandado, sin audiencia y con caución | `solicitud-medida-cautelar-prohibicion-hacer-demandado-civ-1244` |
-| CIV-1246 | Solicitud previa a la demanda de depósito del vehículo en poder del demandado, con caución | `solicitud-previa-demanda-deposito-vehiculo-poder-civ-1246` |
-| CIV-1247 | Solicitud de embargo preventivo de buque conforme al Convenio de 10 de mayo de 1952 | `solicitud-embargo-preventivo-buque-conforme-convenio-civ-1247` |
-| CIV-1248 | Solicitud de embargo preventivo como medida cautelar previa a la demanda principal | `solicitud-embargo-preventivo-como-medida-cautelar-civ-1248` |
-| CIV-1251 | Solicitud de embargo preventivo como medida cautelar en un procedimiento arbitral | `solicitud-embargo-preventivo-como-medida-cautelar-civ-1251` |
-| CIV-1254 | Solicitud de diligencia preliminar para determinar los miembros de un grupo de afectados | `solicitud-diligencia-preliminar-determinar-miembros-civ-1254` |
-| CIV-1255 | Solicitud de aplicar la caución prestada a los gastos de las diligencias preliminares | `solicitud-aplicar-caucion-prestada-gastos-diligencias-civ-1255` |
-| CIV-1256 | Solicitud de depósito de la cosa exhibida u otra medida adecuada para su conservación | `solicitud-deposito-cosa-exhibida-u-otra-medida-civ-1256` |
-| CIV-1257 | Solicitud de diligencia preliminar de exhibición del contrato de seguro de responsabilidad civil | `solicitud-diligencia-preliminar-exhibicion-contrato-civ-1257` |
-| CIV-1258 | Solicitud de diligencia preliminar de exhibición de documento sucesorio (art. 256.1.3 LEC) | `solicitud-diligencia-preliminar-exhibicion-documento-civ-1258` |
-| CIV-2789 | Solicitud de embargo preventivo para asegurar una sentencia extranjera pendiente de exequátur | `solicitud-embargo-preventivo-asegurar-sentencia-civ-2789` |
-| CIV-2794 | Solicitud de diligencia preliminar de exhibición de la póliza del otro implicado en el accidente | `solicitud-diligencia-preliminar-exhibicion-poliza-otro-civ-2794` |
-
 ### Escritos de trámite y otros (42)
 
 | Código | Formulario | Skill |
